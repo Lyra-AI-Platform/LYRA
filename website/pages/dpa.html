@@ -41,48 +41,70 @@
 
 <div id="main" class="legal-content">
   <h1>Data Processing Agreement</h1>
-  <div class="meta">Between Lyra Labs ("Processor") and the website operator ("Controller") · March 28, 2026</div>
+  <div class="meta">Between Lyra Ventures Ltd, trading as Lyra Labs ("Lyra", "Processor") and the website operator that integrates LyraAuth ("Customer", "Controller") · Last updated 17 December 2026</div>
 
-  <h2>1. Roles</h2>
-  <p><strong>Data Controller:</strong> The website operator who integrates LyraAuth and determines the purpose of processing.</p>
-  <p><strong>Data Processor:</strong> Lyra Labs, who processes data on behalf of the Controller.</p>
+  <h2>1. Scope and roles</h2>
+  <p>This agreement forms part of the <a href="terms.html">Terms of Service</a> and applies where Lyra processes personal data on the Customer's behalf to verify visitors to the Customer's website (the <strong>Verification Processing</strong>). For Verification Processing the Customer is controller and Lyra is processor, under the UK GDPR, the Data Protection Act 2018 and, where applicable, the EU GDPR.</p>
+  <p>Lyra separately uses de-identified challenge responses to improve LyraAuth and train Lyra AI models. For that use Lyra is an independent controller and is responsible for its own compliance, as described in the <a href="privacy.html">Privacy Policy</a>. The Customer will tell its visitors about this use in its own privacy notice.</p>
 
-  <h2>2. Subject Matter</h2>
-  <p>Categories of personal data: challenge responses, session identifiers, browser user agent strings.</p>
-  <p>Purpose: Human verification and AI model training data collection.</p>
-
-  <h2>3. Security Measures</h2>
+  <h2>2. Details of the processing</h2>
   <ul>
-    <li>HTTPS encryption for all data in transit</li>
-    <li>AES-256 encryption for data at rest</li>
-    <li>Access controls limiting data access to authorized systems only</li>
-    <li>Regular security reviews</li>
+    <li><strong>Subject matter and nature:</strong> presenting challenges, scoring responses and issuing verification tokens.</li>
+    <li><strong>Duration:</strong> for as long as the Customer uses LyraAuth, then as set out in section 9.</li>
+    <li><strong>Data subjects:</strong> visitors to the Customer's website who are shown a LyraAuth challenge.</li>
+    <li><strong>Personal data:</strong> challenge responses and timings, session identifiers, browser user agent, and IP address (used transiently for abuse prevention and rate limiting).</li>
+    <li><strong>Special category data:</strong> none intended. The Customer will not configure LyraAuth to collect it.</li>
   </ul>
 
-  <h2>4. Data Subject Rights</h2>
-  <p>Lyra Labs will assist the Controller in responding to data subject requests (access, erasure, portability) within 72 hours of request.</p>
-
-  <h2>5. Deletion</h2>
+  <h2>3. Lyra's obligations</h2>
+  <p>Lyra will:</p>
   <ul>
-    <li>Session data: deleted within 30 days of termination</li>
-    <li>Anonymized training records: retained (no personal data linkage possible)</li>
-    <li>Secret keys: invalidated immediately upon termination</li>
+    <li>process the personal data only on the Customer's documented instructions (these terms and the Customer's use of LyraAuth's settings are its instructions), unless the law requires otherwise, in which case Lyra will tell the Customer first unless the law forbids it; and tell the Customer if it believes an instruction infringes data protection law;</li>
+    <li>ensure everyone authorised to process the data is bound by confidentiality;</li>
+    <li>take appropriate technical and organisational measures under Article 32, including encryption in transit, access controls limited to people and systems that need them, hashed or encrypted credentials, rate limiting, and logging;</li>
+    <li>assist the Customer, taking into account the nature of the processing, in responding to data-subject requests and in meeting its obligations on security, breach notification, impact assessments and prior consultation;</li>
+    <li>notify the Customer without undue delay, and in any event within 48 hours, after becoming aware of a personal data breach affecting the Customer's data, with the information reasonably available;</li>
+    <li>make available the information reasonably necessary to demonstrate compliance with this agreement and allow for audits as set out in section 8.</li>
   </ul>
 
-  <h2>6. Audit Rights</h2>
-  <p>The Controller may audit Lyra Labs' compliance with this DPA once per year with 30 days' notice.</p>
+  <h2>4. Sub-processors</h2>
+  <p>The Customer gives general authorisation for Lyra to use sub-processors. Current sub-processors are Lyra's hosting and network providers (including Cloudflare, Inc.). Lyra will give the Customer at least 14 days' notice of a new sub-processor by email or by updating this page; the Customer may object on reasonable data-protection grounds, and if the parties cannot resolve the objection the Customer may terminate LyraAuth and receive a pro-rata refund of prepaid fees. Lyra will impose data-protection obligations on each sub-processor equivalent to those in this agreement and remains responsible for its sub-processors.</p>
 
-  <h2>7. Acceptance</h2>
-  <p>By registering for LyraAuth, the website operator accepts this DPA. For EU/UK deployments, have your legal counsel review this agreement.</p>
+  <h2>5. International transfers</h2>
+  <p>Where Verification Processing involves a restricted transfer outside the UK or EEA, Lyra will ensure an appropriate safeguard is in place, such as UK adequacy regulations, the UK International Data Transfer Addendum to the EU Standard Contractual Clauses, or the UK International Data Transfer Agreement.</p>
+
+  <h2>6. Customer obligations</h2>
+  <p>The Customer is responsible for having a lawful basis for the Verification Processing, for giving its visitors the information required by law (including that LyraAuth is used and that de-identified responses are used by Lyra for AI training), and for the lawfulness of its instructions.</p>
+
+  <h2>7. Data subject requests</h2>
+  <p>If Lyra receives a request from a visitor relating to Verification Processing, it will pass it to the Customer where it can identify the Customer and will not respond itself except to direct the visitor to the Customer, unless the law requires otherwise.</p>
+
+  <h2>8. Audits</h2>
+  <p>On request, Lyra will answer reasonable written security and compliance questionnaires. If that is not enough to demonstrate compliance, the Customer may audit Lyra once a year on at least 30 days' notice, during business hours, at its own cost, subject to confidentiality, and in a way that does not disrupt the Service or compromise other customers' data.</p>
+
+  <h2>9. Deletion and return</h2>
+  <ul>
+    <li>Verification session data is deleted within 24 hours of verification; challenge user agent strings within 30 days.</li>
+    <li>On termination, Lyra will delete remaining Verification Processing data within 30 days unless the law requires it to be kept, and invalidate the Customer's secret keys immediately.</li>
+    <li>De-identified training records held by Lyra as an independent controller are not Customer personal data and are not returned.</li>
+  </ul>
+
+  <h2>10. Liability and order of precedence</h2>
+  <p>Each party's liability under this agreement is subject to the limitations in the Terms of Service, except where the law does not allow it. If this agreement conflicts with the Terms of Service on data protection, this agreement prevails.</p>
+
+  <h2>11. Acceptance</h2>
+  <p>By registering for LyraAuth or integrating it on a website, the Customer accepts this agreement. Customers who need a countersigned copy can request one at <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>.</p>
 
   <h2>Contact</h2>
   <p><a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></p>
+  <p class="legal-notice">Lyra Labs is a trading name of Lyra Ventures Ltd, company number 17547849, registered in England and Wales. Registered office: 124 City Road, London, EC1V 2NX.</p>
 </div>
+
 
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="border-top:none;padding-top:0;">
-      <p>&copy; 2026 Lyra Labs. All rights reserved.</p>
+      <p>&copy; 2026 Lyra Ventures Ltd. All rights reserved.</p>
     </div>
   </div>
 </footer>

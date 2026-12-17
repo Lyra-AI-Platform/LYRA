@@ -499,7 +499,7 @@
       // Training transparency note
       const note = document.createElement('div');
       note.className = 'lyraauth-training-note';
-      note.innerHTML = `By answering, you consent to your response being used to train Lyra AI.
+      note.innerHTML = `Your answer is stored without your IP or identity and used to train Lyra AI.
         <a href="https://lyraauth.com/pages/privacy.html" target="_blank">Learn more</a>`;
       body.appendChild(note);
 

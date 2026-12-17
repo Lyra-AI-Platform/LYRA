@@ -1,3 +1,5 @@
+> **Superseded.** The binding version is the web page in website/pages/ (terms.html, privacy.html, dpa.html), updated 17 December 2026. This file is an old draft kept for history.
+
 # LyraAuth Data Processing Agreement (DPA)
 
 **Between:** Lyra Labs ("LyraAuth Provider")

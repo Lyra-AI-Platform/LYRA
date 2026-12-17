@@ -41,60 +41,113 @@
 
 <div id="main" class="legal-content">
   <h1>Terms of Service</h1>
-  <div class="meta">Last updated: October 18, 2026 · Operated by Lyra Labs · legal@lyraauth.com</div>
+  <div class="meta">Last updated: 17 December 2026 · Lyra Labs, a trading name of Lyra Ventures Ltd · <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></div>
 
-  <h2>1. Overview</h2>
-  <p>LyraAuth is a human verification service that also functions as a training data collection platform for AI models. By using LyraAuth, you agree to these Terms.</p>
+  <h2 id="who">1. Who we are and what these terms cover</h2>
+  <p>lyraauth.com, LyraAuth, Lyra Watch, the Tremor Index, the Newswire, Lyra chat, Lyra Labs and the related APIs, widgets and apps (together, the <strong>Service</strong>) are provided by <strong>Lyra Ventures Ltd</strong>, trading as Lyra Labs, a company registered in England and Wales (company number 17547849), registered office 124 City Road, London, EC1V 2NX (<strong>we</strong>, <strong>us</strong>).</p>
+  <p>By creating an account, integrating LyraAuth, buying a plan or otherwise using the Service you agree to these terms. If you use the Service for a business, you confirm you can bind that business and "you" means the business too. If you do not agree, do not use the Service.</p>
+  <p>Some parts of these terms apply differently depending on whether you are a <strong>business customer</strong> (acting for your trade, business, craft or profession) or a <strong>consumer</strong>. Where we say so, the consumer wording applies to you. Nothing in these terms affects your statutory rights as a consumer.</p>
 
-  <h2>2. The Service</h2>
-  <p>LyraAuth provides:</p>
+  <h2 id="service">2. The Service</h2>
+  <p>LyraAuth is a human-verification widget and API for website forms. It presents short challenges to the people using your website and tells your server whether a response looks human. Lyra Watch, the Tremor Index and the Newswire provide general information. Lyra chat and Lyra Labs give access to AI tools.</p>
+  <p>We may change, improve or withdraw features. If a change materially reduces a paid feature you are using, we will tell you in advance where we reasonably can and, if you are on a paid plan, you may cancel and receive a pro-rata refund of prepaid fees for the unused period.</p>
+
+  <h2 id="accounts">3. Accounts</h2>
   <ul>
-    <li>A widget that presents cognitive challenges to end users</li>
-    <li>Bot/human classification based on challenge responses</li>
-    <li>Collection and storage of anonymized challenge responses as AI training data</li>
-    <li>An API for website operators to verify human users</li>
+    <li>You must be 18 or over to create an account or buy a plan.</li>
+    <li>Give accurate information and keep it up to date. Keep your password and API secret keys confidential. You are responsible for activity under your account and keys until you tell us they have been compromised.</li>
+    <li>Tell us promptly at <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a> if you suspect unauthorised use.</li>
   </ul>
 
-  <h2>3. Data Collection &amp; AI Training</h2>
-  <p>By integrating LyraAuth, you acknowledge and agree that:</p>
+  <h2 id="billing">4. Plans, trials, payment and cancellation</h2>
   <ul>
-    <li>Challenge responses from your users will be collected and used to train Lyra AI models</li>
-    <li>All responses are anonymized before storage — no personally identifiable information is retained</li>
-    <li>The Lyra AI model trained using LyraAuth data is owned by Lyra Labs</li>
-    <li>You must inform your users that their challenge responses may be used for AI training (our widget includes this disclosure)</li>
+    <li><strong>Prices.</strong> Prices are shown on the <a href="/pricing/">pricing page</a> at the time you buy. Payments are processed by Stripe. Prices for business customers exclude VAT where VAT applies.</li>
+    <li><strong>Trials.</strong> A free trial lasts for the period stated when you sign up. If a card is needed to continue, we will not charge you until the trial ends and you have chosen a paid plan.</li>
+    <li><strong>Renewal.</strong> Paid plans renew automatically for the same period (monthly or yearly) until cancelled. You can cancel at any time from your billing page; cancellation takes effect at the end of the current paid period and you keep access until then.</li>
+    <li><strong>Price changes.</strong> We will give at least 30 days' notice of a price increase for an existing subscription. You may cancel before it takes effect.</li>
+    <li><strong>Consumers: 14-day cancellation right.</strong> If you are a consumer, you may cancel a new subscription within 14 days of buying it and receive a refund. If you ask us to start the paid service within those 14 days, which you do by using it, we may deduct an amount proportionate to what was provided before you cancelled. To cancel, use your billing page or email <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>.</li>
+    <li><strong>Refunds.</strong> Apart from the cases in these terms and where the law requires, fees already paid for a period that has started are not refundable.</li>
+    <li><strong>Failed payments.</strong> If a payment fails, we may suspend paid features after reasonable notice until it is paid.</li>
   </ul>
 
-  <h2>4. Acceptable Use</h2>
-  <p>You may not use LyraAuth to collect data for purposes other than human verification. You may not attempt to reverse-engineer or scrape LyraAuth, or to pull training data from the API by any means other than an export feature we offer to your account.</p>
+  <h2 id="lyraauth">5. Using LyraAuth on your website</h2>
+  <p>If you integrate LyraAuth you agree that:</p>
+  <ul>
+    <li><strong>You tell your users.</strong> You will tell people using your website, in your own privacy notice, that you use LyraAuth for human verification and that their challenge responses may be used by Lyra Labs to train AI models. The widget also shows this notice at the time of the challenge.</li>
+    <li><strong>Data roles.</strong> For verifying your visitors we act as your processor under our <a href="dpa.html">Data Processing Agreement</a>, which forms part of these terms. For improving LyraAuth and training Lyra AI models with challenge responses, we act as an independent controller and are responsible for that use as described in our <a href="privacy.html">Privacy Policy</a>.</li>
+    <li><strong>Training data.</strong> Challenge responses are stored for training without names, email addresses or IP addresses and are not linked back to the individual. Models and datasets we build belong to us.</li>
+    <li><strong>No guarantee of bot blocking.</strong> LyraAuth reduces automated abuse. It cannot detect every bot or every human, and it may occasionally challenge or reject a real person. It is one layer of protection and must not be your only security control for payments, accounts or sensitive data. You are responsible for how your website acts on a verification result.</li>
+    <li><strong>Your keys.</strong> Keep your secret key on your server. Never put it in client-side code.</li>
+  </ul>
 
-  <h2 id="market-data">4A. Market Data and the Tremor Index</h2>
+  <h2 id="acceptable-use">6. Acceptable use</h2>
+  <p>You must not, and must not help anyone else to:</p>
+  <ul>
+    <li>use the Service for anything unlawful, fraudulent, harmful or infringing, or to collect data for any purpose other than human verification;</li>
+    <li>reverse-engineer, decompile, solve challenges automatically, sell solved challenges, or try to defeat or bypass the Service, its rate limits or its security;</li>
+    <li>scrape, crawl or bulk-download the Service or its data, or extract training data other than through an export feature we offer to your account;</li>
+    <li>probe or test the Service's security except under our responsible disclosure terms (report to <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>, do not access other people's data, and do not degrade the Service);</li>
+    <li>upload malware, overload our systems, or resell or sublicense the Service without our written consent;</li>
+    <li>use AI outputs from the Service to create content that is unlawful, deceptive or that infringes someone else's rights.</li>
+  </ul>
+
+  <h2 id="ip">7. Intellectual property and content</h2>
+  <p>We and our licensors own the Service, its software, challenges, designs, text and models. We give you a limited, non-exclusive, non-transferable, revocable licence to use the Service under these terms while your account or integration is active.</p>
+  <p>You keep ownership of content you submit. You give us a licence to host, process and display it as needed to provide the Service. If you send feedback or suggestions, we may use them without obligation to you.</p>
+  <p>News headlines, summaries and links belong to their publishers and are shown for reference. If you believe content on the Service infringes your rights, email <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a> with the URL, the work concerned and your contact details, and we will review it promptly.</p>
+
+  <h2 id="ai">8. AI tools and generated output</h2>
+  <p>Lyra chat, Lyra Labs and other AI features produce automated output that can be inaccurate, incomplete or out of date. Output is not professional advice (legal, financial, medical, safety or otherwise). Check anything important with a qualified person before relying on it. Where you provide your own third-party API keys, we store them encrypted and use them only to make the requests you ask for; your use of that third party is governed by its own terms.</p>
+
+  <h2 id="market-data">9. Market data and the Tremor Index</h2>
   <p><strong>Information only.</strong> The Tremor Index and everything on the /market pages (scores, boom and bust probabilities, the bullish/bearish/neutral lean, causes, insider, fund and politician trades, and news headlines) is general market information. It is not financial, investment, tax or legal advice, and it is not a recommendation or offer to buy or sell any security.</p>
-  <p><strong>Not personalised.</strong> Readings do not take your objectives, financial situation, holdings or risk tolerance into account. Lyra Labs is not authorised or regulated by the Financial Conduct Authority or registered as an investment adviser with the US Securities and Exchange Commission or any state.</p>
+  <p><strong>Not personalised.</strong> Readings do not take your objectives, financial situation, holdings or risk tolerance into account. Lyra Ventures Ltd is not authorised or regulated by the Financial Conduct Authority or registered as an investment adviser with the US Securities and Exchange Commission or any state.</p>
   <p><strong>Experimental and unproven.</strong> The probabilities come from a model whose weights were set by hand and are being adjusted as readings are graded. It has not been validated against historical data. Readings can and will be wrong. Past readings, hit rates or performance do not predict future results.</p>
   <p><strong>Data sources.</strong> Prices and the VIX are delayed daily closes from third-party sources. Insider trades and fund holdings come from public SEC filings; 13F holdings are filed up to 45 days after each quarter ends. Politician trades come from public disclosures, which are reported as value ranges and can be filed up to 45 days after the trade. Sources can be late, incomplete, wrong or unavailable; each reading shows which sources responded. We do not guarantee accuracy, completeness or timeliness.</p>
-  <p><strong>News.</strong> We show headlines, short summaries and links to the publisher. Articles belong to their publishers.</p>
   <p><strong>Your decisions.</strong> You are solely responsible for any investment decision you make. Investments can fall as well as rise and you may lose some or all of the money you invest. Consider speaking to an independent, regulated financial adviser.</p>
-  <p><strong>Liability.</strong> To the fullest extent permitted by law, Lyra Labs is not liable for any loss arising from use of, or reliance on, market information on the Service.</p>
-  <p><em>Draft pending review by a financial-services lawyer.</em></p>
 
-  <h2>5. Privacy</h2>
-  <p>See our <a href="privacy.html">Privacy Policy</a> for details on how data is handled.</p>
+  <h2 id="availability">10. Availability and support</h2>
+  <p>We aim to keep the Service available and secure but do not promise it will be uninterrupted, error-free or available at any particular time. We may carry out maintenance, and the Service may be affected by events outside our control. Unless you have a separate signed agreement with us, no service-level commitment applies.</p>
 
-  <h2>6. Limitation of Liability</h2>
-  <p>IN NO EVENT SHALL Lyra Labs BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES. Our total liability shall not exceed the amount paid in the 12 months prior to the claim.</p>
+  <h2 id="warranties">11. Our responsibility for the Service</h2>
+  <p><strong>Consumers:</strong> we must provide the Service with reasonable care and skill, and as described. If we do not, you may be entitled to a repeat performance or a price reduction under the Consumer Rights Act 2015.</p>
+  <p><strong>Business customers:</strong> except as expressly stated in these terms, the Service is provided "as is" and "as available", and all warranties, conditions and terms implied by statute, common law or otherwise are excluded to the fullest extent permitted by law.</p>
 
-  <h2>7. Governing Law</h2>
-  <p>These Terms are governed by the laws of Delaware, USA. Disputes shall be resolved in the courts of Delaware, USA.</p>
+  <h2 id="liability">12. Limitation of liability</h2>
+  <p><strong>What we never limit.</strong> Nothing in these terms limits or excludes our liability for death or personal injury caused by our negligence, for fraud or fraudulent misrepresentation, or for any other liability that cannot be limited or excluded under the law of England and Wales.</p>
+  <p><strong>Business customers.</strong> Subject to the paragraph above: (a) we are not liable, whether in contract, tort (including negligence), breach of statutory duty or otherwise, for any loss of profits, revenue, sales, business, contracts, anticipated savings, goodwill or data, for any loss caused by fraud, bots or attacks against your website, or for any indirect or consequential loss; and (b) our total liability arising out of or in connection with these terms in any 12-month period is limited to the greater of the fees you paid us in the 12 months before the event giving rise to the claim and £100.</p>
+  <p><strong>Consumers.</strong> We are responsible for loss or damage you suffer that is a foreseeable result of our breaking these terms or failing to use reasonable care and skill. We are not responsible for loss or damage that is not foreseeable. We provide the Service for domestic and private use only and are not liable to consumers for loss of profit, loss of business, business interruption or loss of business opportunity. If defective digital content we supplied damages a device or other digital content belonging to you, we will repair the damage or pay you compensation, unless the damage was caused by your failure to follow our instructions or to install free updates.</p>
 
-  <h2>8. Contact</h2>
-  <p>Questions: <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></p>
+  <h2 id="indemnity">13. Indemnity (business customers)</h2>
+  <p>If you are a business customer, you will indemnify us against claims, losses and reasonable costs arising from your breach of these terms, your website or content, or your failure to give your users the notices required by section 5 or by data-protection law.</p>
+
+  <h2 id="termination">14. Suspension and termination</h2>
+  <p>You can stop using the Service and close your account at any time. We may suspend or end your access, with notice where reasonably possible, if you materially or repeatedly breach these terms, fail to pay, create risk or legal exposure for us or other users, or if we stop offering the Service. If we end a paid plan for a reason other than your breach, we will refund prepaid fees for the unused period. Sections that by their nature should continue (including 7, 9, 11, 12, 13 and 16) survive termination.</p>
+
+  <h2 id="third-parties">15. Third-party services and links</h2>
+  <p>The Service uses and links to third-party services, including Stripe for payments, Google AdSense for advertising on some public pages, data providers and news publishers. We are not responsible for third-party websites or services, which have their own terms and privacy policies.</p>
+
+  <h2 id="general">16. General</h2>
+  <ul>
+    <li><strong>Changes to these terms.</strong> We may update these terms. We will post the new version here with a new date and, for material changes affecting paid plans, notify account holders at least 30 days in advance. If you do not agree, you may cancel before the change takes effect.</li>
+    <li><strong>Events outside our control.</strong> We are not liable for delay or failure caused by events beyond our reasonable control.</li>
+    <li><strong>Transfer.</strong> We may transfer our rights and obligations to another organisation; we will tell you and it will not reduce your rights. You may not transfer yours without our written consent.</li>
+    <li><strong>Severability and waiver.</strong> If a court finds part of these terms unenforceable, the rest stays in force. Not enforcing a right immediately does not waive it.</li>
+    <li><strong>Entire agreement (business customers).</strong> These terms, the Privacy Policy and the DPA are the whole agreement between us about the Service and replace earlier understandings. You have not relied on any statement not set out in them.</li>
+    <li><strong>Third-party rights.</strong> No one other than you and us has any right to enforce these terms under the Contracts (Rights of Third Parties) Act 1999.</li>
+    <li><strong>Governing law and courts.</strong> These terms are governed by the law of England and Wales, and the courts of England and Wales have exclusive jurisdiction, except that if you are a consumer living in Scotland or Northern Ireland you may also bring proceedings in your local courts, and consumers keep any mandatory protections of the country where they live.</li>
+  </ul>
+
+  <h2 id="contact">17. Complaints and contact</h2>
+  <p>If you have a complaint, email <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>. We aim to acknowledge complaints within 5 working days and respond fully within 30 days.</p>
   <p class="legal-notice">Lyra Labs is a trading name of Lyra Ventures Ltd, company number 17547849, registered in England and Wales. Registered office: 124 City Road, London, EC1V 2NX.</p>
 </div>
+
 
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="border-top:none;padding-top:0;">
-      <p>&copy; 2026 Lyra Labs. All rights reserved.</p>
+      <p>&copy; 2026 Lyra Ventures Ltd. All rights reserved.</p>
     </div>
   </div>
 </footer>

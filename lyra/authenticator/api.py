@@ -317,7 +317,7 @@ _DEMO_HTML = """<!DOCTYPE html>
       <button type="submit">Continue</button>
       <div class="result" id="r"></div>
     </form>
-    <div class="footer">Protected by <a href="/">LyraAuth</a> · Your answers train Lyra AI</div>
+    <div class="footer">Protected by <a href="/">LyraAuth</a> · Your answers train Lyra AI · <a href="/pages/privacy.html">Privacy</a> · <a href="/pages/terms.html">Terms</a></div>
   </div>
   <script src="/widget.js"></script>
   <script>

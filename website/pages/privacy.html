@@ -42,70 +42,86 @@
 
 <div id="main" class="legal-content">
   <h1>Privacy Policy</h1>
-  <div class="meta">Last updated: October 20, 2026 · Lyra Labs · legal@lyraauth.com</div>
+  <div class="meta">Last updated: 17 December 2026 · Lyra Labs · <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></div>
 
-  <h2>What We Collect</h2>
-  <p>When an end user completes a LyraAuth challenge, we collect:</p>
+  <h2>Who We Are</h2>
+  <p>Lyra AI and lyraauth.com are run by Lyra Labs, which is responsible for your information under UK data protection law (the "controller"). Legal details are in the notice at the end of this page. No data protection officer has been appointed; contact us at <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>.</p>
+
+  <h2>People Answering a LyraAuth Challenge</h2>
+  <p>When you complete a LyraAuth challenge on a website, we process:</p>
   <ul>
-    <li>The challenge response (text or selection)</li>
-    <li>Response timing (milliseconds)</li>
-    <li>A random session identifier (not linked to any personal identity)</li>
-    <li>Browser user agent string</li>
+    <li>The challenge response (text or selection) and response timing</li>
+    <li>A random session identifier</li>
+    <li>Your browser user agent string</li>
+    <li>Your IP address, briefly and in memory, to stop abuse and rate-limit requests</li>
   </ul>
-  <p>We do <strong>not</strong> collect: names, email addresses, IP addresses, cookies, or any cross-site tracking data.</p>
+  <p>We do <strong>not</strong> collect your name or email address through the widget, set advertising cookies, or track you across websites. The website you are using decides to use LyraAuth and is the controller for verifying you; we act as its processor for that purpose. Its own privacy notice also applies.</p>
+  <p><strong>AI training.</strong> We keep challenge responses to improve LyraAuth and to train Lyra AI models. For that purpose we are the controller. Before storing a response for training we remove the session link, IP address and user agent, so the stored record is not linked to you. Please do not type personal information into a challenge. This disclosure is shown in the widget at the time of the challenge. Our lawful basis is our legitimate interests in operating and improving bot protection and our AI models; you can object at any time by emailing us, and you can avoid it by not completing a LyraAuth challenge.</p>
 
   <h2>Lyra Accounts</h2>
-  <p>The above covers people answering a LyraAuth challenge. If you create a Lyra account on lyraauth.com, we also hold:</p>
+  <p>If you create a Lyra account on lyraauth.com, we also hold:</p>
   <ul>
-    <li>Your email address and a one-way hash of your password (never the password itself)</li>
-    <li>Your plan, trial dates and usage counts</li>
-    <li>Two sign-in cookies: <code>lyra_session</code> (keeps you signed in, unreadable by page scripts) and <code>lyra_in</code> (tells the page you are signed in). Both expire after 7 days or when you sign out. They are needed for the site to work and are not used for tracking.</li>
+    <li>Your email address and a one-way hash of your password (never the password itself), or the identifier and email Google or Apple share with us if you sign in with them</li>
+    <li>Your plan, trial dates and usage counts, websites and keys you register, and content you create in the Service</li>
+    <li>For each signed-in browser, the IP address and user agent at sign-in, kept with that session so you and we can spot unauthorised access. Sessions end after 30 days or when you sign out.</li>
+    <li>Two sign-in cookies: <code>lyra_session</code> (keeps you signed in, unreadable by page scripts) and <code>lyra_in</code> (tells the page you are signed in). Both expire after 30 days or when you sign out. They are strictly necessary for the site to work and are not used for tracking.</li>
   </ul>
   <p>Payments are handled by Stripe. We never see your card number; we keep only the Stripe customer and subscription IDs. Stripe's own policy: <a href="https://stripe.com/privacy">stripe.com/privacy</a>.</p>
-  <p>Account data is kept while your account is open and deleted within 30 days of you asking us to close it, except billing records we must keep by law (normally 6 years).</p>
 
-  <h2>How We Use It</h2>
+  <h2>Why We Use Your Information and Our Lawful Basis</h2>
   <ul>
-    <li><strong>Bot detection:</strong> Determine whether the respondent is human</li>
-    <li><strong>AI training:</strong> Anonymized responses become training examples for Lyra AI models</li>
-    <li><strong>Service improvement:</strong> Aggregate analytics to improve challenge quality</li>
+    <li><strong>Providing your account, plan and the Service:</strong> performance of our contract with you.</li>
+    <li><strong>Bot detection, security, fraud and abuse prevention:</strong> our legitimate interests, and those of the websites using LyraAuth, in keeping services safe.</li>
+    <li><strong>Improving LyraAuth and training AI models:</strong> our legitimate interests, as explained above.</li>
+    <li><strong>Billing records and tax:</strong> legal obligation.</li>
+    <li><strong>Optional Lyra Watch alerts and personalised ads:</strong> your consent, which you can withdraw at any time.</li>
   </ul>
 
   <h2>Emails</h2>
   <p>We send account emails you need, such as password resets and security notices. Lyra Watch alerts are off until you switch them on, and we keep the date you did so. Every alert has an unsubscribe link, or you can turn them off in your account. Emails are delivered by our email provider, which handles your address only to send them.</p>
 
-  <h2>AI Training Disclosure</h2>
-  <p>By answering a LyraAuth challenge, users consent to their anonymized response being used to train AI models operated by Lyra Labs. This disclosure is shown directly in the LyraAuth widget at the time of challenge completion.</p>
-
   <h2>Data Retention</h2>
   <ul>
-    <li>Session tokens: deleted within 24 hours of verification</li>
-    <li>Anonymized training records: retained indefinitely (no personal data linkage)</li>
-    <li>User agent strings: retained for 30 days then deleted</li>
+    <li>Challenge session tokens: deleted within 24 hours of verification</li>
+    <li>User agent strings from challenges: retained for up to 30 days then deleted</li>
+    <li>IP addresses used for rate-limiting: held in memory only and discarded within minutes</li>
+    <li>De-identified training records: retained for as long as they are useful for training</li>
+    <li>Account data: kept while your account is open and deleted within 30 days of you asking us to close it, except billing records we must keep by law (normally 6 years)</li>
   </ul>
 
-  <h2>Your Rights (GDPR / CCPA)</h2>
-  <p>If you are in the EU, UK, or California, you have the right to access, correct, or delete your data. Since responses are anonymized and not linked to any identity, we cannot identify individual records. To exercise rights: <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></p>
+  <h2>Who We Share It With</h2>
+  <p>We do not sell personal information. We share it only with service providers who help us run the Service under contract (hosting and network security, including Cloudflare; payments, Stripe; our email delivery provider; Google and Apple if you choose to sign in with them; Google AdSense on some public pages) and where the law requires. Some of these providers process data outside the UK, including in the United States. Where they do, we rely on UK adequacy regulations or the UK International Data Transfer Agreement or Addendum, or equivalent safeguards.</p>
 
-  <h2>No Third-Party Tracking</h2>
-  <p>We do not sell data to third parties. We do not fingerprint users across websites. The LyraAuth verification widget on customers' sites never shows ads and sets no advertising cookies.</p>
+  <h2>Your Rights</h2>
+  <p>Under UK and EU data protection law you have the right to access, correct, delete, restrict or receive a copy of your personal information, to object to processing based on legitimate interests, and to withdraw consent at any time. California residents have equivalent rights to know, delete and correct, and we do not sell or share personal information for cross-context behavioural advertising outside the consent-based ads described below. De-identified training records are not linked to you, so we usually cannot find them; we will tell you if that is the case. To exercise your rights, email <a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a>. We will reply within one month and may need to verify your identity.</p>
+  <p>You also have the right to complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk/make-a-complaint/" rel="noopener">ico.org.uk</a>), though we would appreciate the chance to resolve your concern first.</p>
+
+  <h2>No Third-Party Tracking in the Widget</h2>
+  <p>We do not fingerprint users across websites. The LyraAuth verification widget on customers' sites never shows ads and sets no advertising cookies.</p>
   <h3 style="margin-top:18px">Advertising on lyraauth.com</h3>
-  <p>Some public pages of lyraauth.com (for example the homepage, the Newswire, Lyra Watch and the Tremor Index pages) may show ads served by Google AdSense. Member pages, your account and billing pages, and everyone on a paid plan or Lyra Watch Pro never see these ads.</p>
+  <p>Some public pages of lyraauth.com (for example the Newswire, Lyra Watch and the Tremor Index pages) may show ads served by Google AdSense. Member pages, your account and billing pages, and everyone on a paid plan or Lyra Watch Pro never see these ads.</p>
   <p>Google and its partners use cookies and similar identifiers to show and measure these ads, and, with your consent, to personalise them. Visitors in the UK, the EEA and Switzerland are asked for consent first through Google's certified consent message, and can change their choice at any time from the "Privacy and cookie settings" link it adds. You can also manage Google ad personalisation at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>. How Google uses data from sites that use its services: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
 
-  <h2>Who We Are</h2>
-  <p>Lyra AI and lyraauth.com are run by Lyra Labs, which is responsible for your information under UK data protection law (the "controller"). Legal details are in the notice at the end of this page.</p>
+  <h2>Security</h2>
+  <p>We use encryption in transit, hashed passwords, encrypted storage of third-party API keys, access controls and rate limiting. No internet service is completely secure. If we suffer a breach that is likely to put your rights at risk, we will tell you and the ICO as the law requires.</p>
+
+  <h2>Children</h2>
+  <p>Lyra accounts are for people aged 18 or over. We do not knowingly create accounts for children.</p>
+
+  <h2>Changes</h2>
+  <p>We will post changes to this policy here and update the date above. If a change materially affects how we use your account data, we will tell account holders by email.</p>
 
   <h2>Contact</h2>
-  <p><a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a></p>
+  <p><a href="mailto:legal@lyraauth.com">legal@lyraauth.com</a> · See also our <a href="terms.html">Terms of Service</a> and <a href="dpa.html">Data Processing Agreement</a>.</p>
 
   <p class="legal-notice" style="margin-top:56px;font-size:11px;line-height:1.5;opacity:.6">Legal notice: Lyra Labs is a trading name of Lyra Ventures Ltd, company number 17547849, registered in England and Wales. Registered office: 124 City Road, London, EC1V 2NX. Lyra Ventures Ltd is the controller of personal data described in this policy. Contact: legal@lyraauth.com.</p>
 </div>
 
+
 <footer class="footer">
   <div class="container">
     <div class="footer-bottom" style="border-top:none;padding-top:0;">
-      <p>&copy; 2026 Lyra Labs. All rights reserved.</p>
+      <p>&copy; 2026 Lyra Ventures Ltd. All rights reserved.</p>
     </div>
   </div>
 </footer>
